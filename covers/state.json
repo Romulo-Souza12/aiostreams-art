@@ -6,9 +6,9 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-    "id": "tt32213169",
-    "name": "Way of the Warrior Kid",
+    "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+    "id": "tt6262770",
+    "name": "Tenzing",
     "type": "movie"
   },
   "appletv/sci-fi.jpg": {
@@ -18,9 +18,9 @@
     "type": "series"
   },
   "appletv/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/xCTW6uzOWasbTivZIeQc2AsEIWr.jpg",
-    "id": "tt0068359",
-    "name": "A Charlie Brown Thanksgiving",
+    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "id": "tt32213169",
+    "name": "Way of the Warrior Kid",
     "type": "movie"
   },
   "crunchyroll/action.jpg": {
@@ -54,9 +54,9 @@
     "type": "series"
   },
   "disney/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-    "id": "tt6263850",
-    "name": "Deadpool & Wolverine",
+    "background": "https://image.tmdb.org/t/p/original/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+    "id": "tt10872600",
+    "name": "Spider-Man: No Way Home",
     "type": "movie"
   },
   "disney/animation.jpg": {
@@ -108,9 +108,9 @@
     "type": "movie"
   },
   "hbomax/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/399731/backgrounds/61a1584479b19.jpg",
-    "id": "tt11041332",
-    "name": "Yellowjackets",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/467092/backgrounds/6ac199bc68f3f.jpg",
+    "id": "tt37972251",
+    "name": "WAR (2026)",
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
@@ -150,21 +150,21 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/410743/backgrounds/6ac15c4dd7a7c.jpg",
-    "id": "tt11231226",
-    "name": "Reasonable Doubt (2022)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
+    "id": "tt15791630",
+    "name": "The Kardashians",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
-    "id": "tt50828463",
-    "name": "Nate Bargatze: Good for Nathan",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
-    "id": "tt0121955",
-    "name": "South Park",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
+    "id": "tt16358384",
+    "name": "Tulsa King",
     "type": "series"
   },
   "heroes/peacock.jpg": {
@@ -180,10 +180,10 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+    "id": "tt32358390",
+    "name": "The Cycle",
+    "type": "movie"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/hofnlIyF6bePkgQOpcuRWLvzf15.jpg",
@@ -204,9 +204,9 @@
     "type": "movie"
   },
   "hulu/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/pS9Aub8MPyQbENblGD8mHeaqMuv.jpg",
-    "id": "tt7784604",
-    "name": "Hereditary",
+    "background": "https://image.tmdb.org/t/p/original/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
+    "id": "tt5040012",
+    "name": "Nosferatu",
     "type": "movie"
   },
   "hulu/top-10.jpg": {
@@ -288,9 +288,9 @@
     "type": "movie"
   },
   "peacock/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
-    "id": "tt36303063",
-    "name": "Unbearable Christmas",
+    "background": "https://image.tmdb.org/t/p/original/qcVrlyPFlPgCsmzorvELvpJN9Be.jpg",
+    "id": "tt0212338",
+    "name": "Meet the Parents",
     "type": "movie"
   },
   "peacock/crime.jpg": {
@@ -336,9 +336,9 @@
     "type": "movie"
   },
   "prime/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/w4ssqWwSiSumZve63L1gtXd3bC5.jpg",
-    "id": "tt32881442",
-    "name": "Monkey\u2019s Magic Merry Go Round",
+    "background": "https://image.tmdb.org/t/p/original/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
+    "id": "tt13560574",
+    "name": "X",
     "type": "movie"
   },
   "prime/originals.jpg": {
