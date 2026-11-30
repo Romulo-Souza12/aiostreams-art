@@ -6,9 +6,9 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
-    "id": "tt6262770",
-    "name": "Tenzing",
+    "background": "https://image.tmdb.org/t/p/original/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
+    "id": "tt15095848",
+    "name": "Being Heumann",
     "type": "movie"
   },
   "appletv/sci-fi.jpg": {
@@ -36,9 +36,9 @@
     "type": "movie"
   },
   "crunchyroll/comedy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/464977/backgrounds/6855ba673a078.jpg",
-    "id": "tt38976904",
-    "name": "The Daily Life of a Part-time Torturer",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/414096/backgrounds/634dc1ea72b41.jpg",
+    "id": "tt16764368",
+    "name": "Urusei Yatsura (2022)",
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
+    "id": "tt39394153",
+    "name": "Firefly Wedding",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -78,15 +78,15 @@
     "type": "series"
   },
   "disney/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-    "id": "tt1757678",
-    "name": "Avatar: Fire and Ash",
+    "background": "https://image.tmdb.org/t/p/original/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+    "id": "tt10676052",
+    "name": "The Fantastic 4: First Steps",
     "type": "movie"
   },
   "disney/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "id": "tt0099785",
-    "name": "Home Alone",
+    "background": "https://image.tmdb.org/t/p/original/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
+    "id": "tt43589736",
+    "name": "Mickey's Home Alone",
     "type": "movie"
   },
   "hbomax/comedy.jpg": {
@@ -108,9 +108,9 @@
     "type": "movie"
   },
   "hbomax/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/467092/backgrounds/6ac199bc68f3f.jpg",
-    "id": "tt37972251",
-    "name": "WAR (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/364412/backgrounds/65258e9c2a5d7.jpg",
+    "id": "tt4406178",
+    "name": "The Gilded Age",
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
+    "id": "tt33334216",
+    "name": "The Exiled Heavy Knight Knows How to Game the System",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -144,9 +144,9 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/364412/backgrounds/65258e9c2a5d7.jpg",
-    "id": "tt4406178",
-    "name": "The Gilded Age",
+    "background": "https://image.tmdb.org/t/p/original/vlIMuXMZ3BYUNddKXzBhsrG8pjk.jpg",
+    "id": "tt50141720",
+    "name": "The Mad Pooper",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -174,9 +174,9 @@
     "type": "series"
   },
   "heroes/prime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/424855/backgrounds/6b07816cd33a1.jpg",
-    "id": "tt18224594",
-    "name": "Blade Runner 2099",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
+    "id": "tt7631058",
+    "name": "The Lord of the Rings: The Rings of Power",
     "type": "series"
   },
   "heroes/shudder.jpg": {
@@ -210,9 +210,9 @@
     "type": "movie"
   },
   "hulu/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-    "id": "tt1392170",
-    "name": "The Hunger Games",
+    "background": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+    "id": "tt31349844",
+    "name": "Runner",
     "type": "movie"
   },
   "netflix/comedy.jpg": {
@@ -276,21 +276,21 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
-    "id": "tt1340138",
-    "name": "Terminator Genisys",
+    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
+    "id": "tt2109248",
+    "name": "Transformers: Age of Extinction",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
-    "id": "tt46076014",
-    "name": "The JLO Show",
+    "background": "https://image.tmdb.org/t/p/original/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+    "id": "tt44866108",
+    "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qcVrlyPFlPgCsmzorvELvpJN9Be.jpg",
-    "id": "tt0212338",
-    "name": "Meet the Parents",
+    "background": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "id": "tt0314331",
+    "name": "Love Actually",
     "type": "movie"
   },
   "peacock/crime.jpg": {
@@ -342,9 +342,9 @@
     "type": "movie"
   },
   "prime/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
-    "id": "tt7631058",
-    "name": "The Lord of the Rings: The Rings of Power",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/424855/backgrounds/6b07816cd33a1.jpg",
+    "id": "tt18224594",
+    "name": "Blade Runner 2099",
     "type": "series"
   },
   "prime/sci-fi.jpg": {
