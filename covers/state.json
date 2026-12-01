@@ -6,9 +6,9 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-    "id": "tt15095848",
-    "name": "Being Heumann",
+    "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+    "id": "tt6262770",
+    "name": "Tenzing",
     "type": "movie"
   },
   "appletv/sci-fi.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
-    "id": "tt39394153",
-    "name": "Firefly Wedding",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -114,7 +114,7 @@
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+    "background": "https://image.tmdb.org/t/p/original/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
     "id": "tt15239678",
     "name": "Dune: Part Two",
     "type": "movie"
@@ -132,21 +132,21 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/79590/backgrounds/66f4c617a35f7.jpg",
-    "id": "tt0463398",
-    "name": "Dancing with the Stars",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/426606/backgrounds/6aad14d25dfd9.jpg",
+    "id": "tt23112594",
+    "name": "VisionQuest",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vlIMuXMZ3BYUNddKXzBhsrG8pjk.jpg",
-    "id": "tt50141720",
-    "name": "The Mad Pooper",
+    "background": "https://artworks.thetvdb.com/banners/series/208111/backgrounds/5f8f2b609e944.jpg",
+    "id": "tt1800864",
+    "name": "Gold Rush",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -156,15 +156,15 @@
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/485060/backgrounds/6b096e56f214f.jpg",
+    "id": "tt50366235",
+    "name": "Salish's 12 Games of Christmas",
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
-    "id": "tt16358384",
-    "name": "Tulsa King",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
+    "id": "tt0121955",
+    "name": "South Park",
     "type": "series"
   },
   "heroes/peacock.jpg": {
@@ -192,9 +192,9 @@
     "type": "movie"
   },
   "hulu/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-    "id": "tt33612209",
-    "name": "The Devil Wears Prada 2",
+    "background": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
+    "id": "tt0097958",
+    "name": "National Lampoon's Christmas Vacation",
     "type": "movie"
   },
   "hulu/drama.jpg": {
@@ -246,9 +246,9 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/484688/backgrounds/6b01e2daed314.jpg",
-    "id": "tt33004920",
-    "name": "The Trials of Karen Read",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "paramount/action.jpg": {
@@ -276,9 +276,9 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
-    "id": "tt2109248",
-    "name": "Transformers: Age of Extinction",
+    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+    "id": "tt1340138",
+    "name": "Terminator Genisys",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
@@ -354,7 +354,7 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+    "background": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
     "id": "tt39316936",
     "name": "Clashing Through the Snow",
     "type": "movie"
