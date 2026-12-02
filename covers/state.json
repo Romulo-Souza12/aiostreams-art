@@ -24,9 +24,9 @@
     "type": "movie"
   },
   "crunchyroll/action.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/405920/backgrounds/6181af0258553.jpg",
-    "id": "tt13706018",
-    "name": "SPY x FAMILY",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/424536/backgrounds/64e6cbe29d9c0.jpg",
+    "id": "tt22248376",
+    "name": "Frieren: Beyond Journey's End",
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
@@ -36,15 +36,15 @@
     "type": "movie"
   },
   "crunchyroll/comedy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/414096/backgrounds/634dc1ea72b41.jpg",
-    "id": "tt16764368",
-    "name": "Urusei Yatsura (2022)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/405920/backgrounds/6181af0258553.jpg",
+    "id": "tt13706018",
+    "name": "SPY x FAMILY",
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/424536/backgrounds/64e6cbe29d9c0.jpg",
-    "id": "tt22248376",
-    "name": "Frieren: Beyond Journey's End",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/432832/backgrounds/66fc835539bdd.jpg",
+    "id": "tt30217403",
+    "name": "DAN DA DAN",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
@@ -192,9 +192,9 @@
     "type": "movie"
   },
   "hulu/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-    "id": "tt0097958",
-    "name": "National Lampoon's Christmas Vacation",
+    "background": "https://image.tmdb.org/t/p/original/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+    "id": "tt33612209",
+    "name": "The Devil Wears Prada 2",
     "type": "movie"
   },
   "hulu/drama.jpg": {
@@ -282,7 +282,7 @@
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+    "background": "https://image.tmdb.org/t/p/original/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
     "id": "tt44866108",
     "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
     "type": "movie"
