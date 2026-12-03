@@ -30,15 +30,15 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "id": "tt32820897",
-    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "id": "tt30472557",
+    "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
   },
   "crunchyroll/comedy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/405920/backgrounds/6181af0258553.jpg",
-    "id": "tt13706018",
-    "name": "SPY x FAMILY",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/450072/backgrounds/695aa4361590d.jpg",
+    "id": "tt38646611",
+    "name": "Hana-Kimi",
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -114,7 +114,7 @@
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+    "background": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
     "id": "tt15239678",
     "name": "Dune: Part Two",
     "type": "movie"
@@ -132,33 +132,33 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/426606/backgrounds/6aad14d25dfd9.jpg",
-    "id": "tt23112594",
-    "name": "VisionQuest",
+    "background": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+    "id": "tt43677787",
+    "name": "Family Guy The Peter Clause",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/208111/backgrounds/5f8f2b609e944.jpg",
-    "id": "tt1800864",
-    "name": "Gold Rush",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
+    "id": "tt9170070",
+    "name": "90 Day Fianc\u00e9: The Other Way",
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
-    "id": "tt15791630",
-    "name": "The Kardashians",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
+    "id": "tt0056758",
+    "name": "General Hospital",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/485060/backgrounds/6b096e56f214f.jpg",
-    "id": "tt50366235",
-    "name": "Salish's 12 Games of Christmas",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -180,21 +180,21 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-    "id": "tt32358390",
-    "name": "The Cycle",
+    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+    "id": "tt36893729",
+    "name": "Ice Cream Man",
     "type": "movie"
   },
   "hulu/animation.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/hofnlIyF6bePkgQOpcuRWLvzf15.jpg",
-    "id": "tt0327597",
-    "name": "Coraline",
+    "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
+    "id": "tt32820897",
+    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "type": "movie"
   },
   "hulu/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-    "id": "tt33612209",
-    "name": "The Devil Wears Prada 2",
+    "background": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "id": "tt0104431",
+    "name": "Home Alone 2: Lost in New York",
     "type": "movie"
   },
   "hulu/drama.jpg": {
@@ -222,9 +222,9 @@
     "type": "movie"
   },
   "netflix/drama.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/431162/backgrounds/677ed0320e43e.jpg",
-    "id": "tt26743760",
-    "name": "The Apothecary Diaries",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
+    "id": "tt37433759",
+    "name": "Trinity (2026)",
     "type": "series"
   },
   "netflix/horror.jpg": {
@@ -246,9 +246,9 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
+    "id": "tt0185103",
+    "name": "WWE Raw",
     "type": "series"
   },
   "paramount/action.jpg": {
@@ -282,9 +282,9 @@
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
-    "id": "tt44866108",
-    "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "background": "https://image.tmdb.org/t/p/original/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
+    "id": "tt29494959",
+    "name": "The Deputy",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -306,15 +306,15 @@
     "type": "movie"
   },
   "peacock/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
-    "id": "tt30887701",
-    "name": "Pinocchio: Unstrung",
+    "background": "https://image.tmdb.org/t/p/original/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+    "id": "tt0078748",
+    "name": "Alien",
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
-    "id": "tt32890033",
-    "name": "Minions & Monsters",
+    "background": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+    "id": "tt1951264",
+    "name": "The Hunger Games: Catching Fire",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -336,9 +336,9 @@
     "type": "movie"
   },
   "prime/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
-    "id": "tt13560574",
-    "name": "X",
+    "background": "https://image.tmdb.org/t/p/original/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+    "id": "tt27047903",
+    "name": "Scream 7",
     "type": "movie"
   },
   "prime/originals.jpg": {
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-    "id": "tt36893729",
-    "name": "Ice Cream Man",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
+    "id": "tt6289132",
+    "name": "The Boulet Brothers' Dragula",
+    "type": "series"
   }
 }
