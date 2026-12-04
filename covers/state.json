@@ -42,15 +42,15 @@
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/432832/backgrounds/66fc835539bdd.jpg",
-    "id": "tt30217403",
-    "name": "DAN DA DAN",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/414096/backgrounds/634dc1ea72b41.jpg",
+    "id": "tt16764368",
+    "name": "Urusei Yatsura (2022)",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/432815/backgrounds/6509b0aa5874f.jpg",
+    "id": "tt28313387",
+    "name": "A Returner's Magic Should Be Special",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -132,45 +132,45 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
-    "id": "tt43677787",
-    "name": "Family Guy The Peter Clause",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/79590/backgrounds/66f4c617a35f7.jpg",
+    "id": "tt0463398",
+    "name": "Dancing with the Stars",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
-    "id": "tt9170070",
-    "name": "90 Day Fianc\u00e9: The Other Way",
-    "type": "series"
-  },
-  "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
-    "id": "tt0056758",
-    "name": "General Hospital",
-    "type": "series"
-  },
-  "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
-    "type": "series"
-  },
-  "heroes/paramount.jpg": {
     "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
     "id": "tt0121955",
     "name": "South Park",
     "type": "series"
   },
+  "heroes/hulu.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/463505/backgrounds/6947c937ca0c4.jpg",
+    "id": "tt36885662",
+    "name": "Best Medicine",
+    "type": "series"
+  },
+  "heroes/netflix.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
+    "id": "tt37433759",
+    "name": "Trinity (2026)",
+    "type": "series"
+  },
+  "heroes/paramount.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/72108-4.jpg",
+    "id": "tt0364845",
+    "name": "NCIS",
+    "type": "series"
+  },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463422/backgrounds/6b0615f032788.jpg",
-    "id": "tt36843594",
-    "name": "Dig (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/372309/backgrounds/66c38af22e4a7.jpg",
+    "id": "tt11363282",
+    "name": "The Real Housewives of Salt Lake City",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -198,15 +198,15 @@
     "type": "movie"
   },
   "hulu/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
-    "id": "tt0458352",
-    "name": "The Devil Wears Prada",
+    "background": "https://image.tmdb.org/t/p/original/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+    "id": "tt0482571",
+    "name": "The Prestige",
     "type": "movie"
   },
   "hulu/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
-    "id": "tt5040012",
-    "name": "Nosferatu",
+    "background": "https://image.tmdb.org/t/p/original/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+    "id": "tt17526714",
+    "name": "The Substance",
     "type": "movie"
   },
   "hulu/top-10.jpg": {
@@ -222,9 +222,9 @@
     "type": "movie"
   },
   "netflix/drama.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
-    "id": "tt37433759",
-    "name": "Trinity (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/431162/backgrounds/677ed0320e43e.jpg",
+    "id": "tt26743760",
+    "name": "The Apothecary Diaries",
     "type": "series"
   },
   "netflix/horror.jpg": {
@@ -246,9 +246,9 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
-    "id": "tt0185103",
-    "name": "WWE Raw",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "paramount/action.jpg": {
@@ -276,15 +276,15 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
-    "id": "tt1340138",
-    "name": "Terminator Genisys",
+    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
+    "id": "tt2109248",
+    "name": "Transformers: Age of Extinction",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
-    "id": "tt29494959",
-    "name": "The Deputy",
+    "background": "https://image.tmdb.org/t/p/original/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+    "id": "tt34379051",
+    "name": "By Any Means",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -354,9 +354,9 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-    "id": "tt39316936",
-    "name": "Clashing Through the Snow",
+    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "id": "tt16995302",
+    "name": "The Man with the Bag",
     "type": "movie"
   },
   "shudder/top-10.jpg": {
