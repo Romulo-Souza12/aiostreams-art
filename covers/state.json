@@ -216,9 +216,9 @@
     "type": "movie"
   },
   "netflix/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-    "id": "tt38515310",
-    "name": "A Dog's Perfect Christmas",
+    "background": "https://image.tmdb.org/t/p/original/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+    "id": "tt38192494",
+    "name": "Scene",
     "type": "movie"
   },
   "netflix/drama.jpg": {
@@ -330,9 +330,9 @@
     "type": "movie"
   },
   "prime/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
-    "id": "tt12735488",
-    "name": "Kalki 2898-AD",
+    "background": "https://image.tmdb.org/t/p/original/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+    "id": "tt18351090",
+    "name": "Perfect Liars",
     "type": "movie"
   },
   "prime/horror.jpg": {
@@ -354,7 +354,7 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "background": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
     "id": "tt16995302",
     "name": "The Man with the Bag",
     "type": "movie"
