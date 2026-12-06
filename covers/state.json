@@ -18,7 +18,7 @@
     "type": "series"
   },
   "appletv/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "background": "https://image.tmdb.org/t/p/original/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
     "id": "tt32213169",
     "name": "Way of the Warrior Kid",
     "type": "movie"
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/432815/backgrounds/6509b0aa5874f.jpg",
-    "id": "tt28313387",
-    "name": "A Returner's Magic Should Be Special",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
+    "id": "tt33334216",
+    "name": "The Exiled Heavy Knight Knows How to Game the System",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -84,9 +84,9 @@
     "type": "movie"
   },
   "disney/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
-    "id": "tt43589736",
-    "name": "Mickey's Home Alone",
+    "background": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "id": "tt0099785",
+    "name": "Home Alone",
     "type": "movie"
   },
   "hbomax/comedy.jpg": {
@@ -126,9 +126,9 @@
     "type": "movie"
   },
   "heroes/appletv.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/455562/backgrounds/6921780c3b5fc.jpg",
-    "id": "tt31710249",
-    "name": "Stick",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/430654/backgrounds/6b088f1588d98.jpg",
+    "id": "tt26598805",
+    "name": "Nocturne",
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
@@ -138,9 +138,9 @@
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/79590/backgrounds/66f4c617a35f7.jpg",
-    "id": "tt0463398",
-    "name": "Dancing with the Stars",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/402910/backgrounds/631c553d43765.jpg",
+    "id": "tt14218830",
+    "name": "Abbott Elementary",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
@@ -150,9 +150,9 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463505/backgrounds/6947c937ca0c4.jpg",
-    "id": "tt36885662",
-    "name": "Best Medicine",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
+    "id": "tt15791630",
+    "name": "The Kardashians",
     "type": "series"
   },
   "heroes/netflix.jpg": {
@@ -162,15 +162,15 @@
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/72108-4.jpg",
-    "id": "tt0364845",
-    "name": "NCIS",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
+    "id": "tt16358384",
+    "name": "Tulsa King",
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/372309/backgrounds/66c38af22e4a7.jpg",
-    "id": "tt11363282",
-    "name": "The Real Housewives of Salt Lake City",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/278266-1.jpg",
+    "id": "tt2815522",
+    "name": "Southern Charm",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,9 +180,9 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-    "id": "tt36893729",
-    "name": "Ice Cream Man",
+    "background": "https://image.tmdb.org/t/p/original/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+    "id": "tt32358390",
+    "name": "The Cycle",
     "type": "movie"
   },
   "hulu/animation.jpg": {
@@ -210,13 +210,13 @@
     "type": "movie"
   },
   "hulu/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-    "id": "tt31349844",
-    "name": "Runner",
+    "background": "https://image.tmdb.org/t/p/original/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+    "id": "tt21285562",
+    "name": "The Dog Stars",
     "type": "movie"
   },
   "netflix/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+    "background": "https://image.tmdb.org/t/p/original/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "id": "tt38192494",
     "name": "Scene",
     "type": "movie"
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-    "id": "tt1951264",
-    "name": "The Hunger Games: Catching Fire",
+    "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+    "id": "tt13609648",
+    "name": "Sense and Sensibility",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -330,9 +330,9 @@
     "type": "movie"
   },
   "prime/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-    "id": "tt18351090",
-    "name": "Perfect Liars",
+    "background": "https://image.tmdb.org/t/p/original/oz4U9eA6ilYf1tyiVuGmkftdLac.jpg",
+    "id": "tt21909764",
+    "name": "My Fault",
     "type": "movie"
   },
   "prime/horror.jpg": {
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+    "id": "tt36893729",
+    "name": "Ice Cream Man",
+    "type": "movie"
   }
 }
