@@ -6,9 +6,9 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
-    "id": "tt6262770",
-    "name": "Tenzing",
+    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "id": "tt32213169",
+    "name": "Way of the Warrior Kid",
     "type": "movie"
   },
   "appletv/sci-fi.jpg": {
@@ -18,9 +18,9 @@
     "type": "series"
   },
   "appletv/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
-    "id": "tt32213169",
-    "name": "Way of the Warrior Kid",
+    "background": "https://image.tmdb.org/t/p/original/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+    "id": "tt0059026",
+    "name": "A Charlie Brown Christmas",
     "type": "movie"
   },
   "crunchyroll/action.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -126,15 +126,15 @@
     "type": "movie"
   },
   "heroes/appletv.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/430654/backgrounds/6b088f1588d98.jpg",
-    "id": "tt26598805",
-    "name": "Nocturne",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/408436/backgrounds/6b0fe5eab3c98.jpg",
+    "id": "tt15203646",
+    "name": "Bad Monkey",
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
+    "id": "tt39394153",
+    "name": "Firefly Wedding",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -150,15 +150,15 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
-    "id": "tt15791630",
-    "name": "The Kardashians",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/74897-1.jpg",
+    "id": "tt0437005",
+    "name": "Hell's Kitchen (US)",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
-    "id": "tt37433759",
-    "name": "Trinity (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -168,9 +168,9 @@
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/278266-1.jpg",
-    "id": "tt2815522",
-    "name": "Southern Charm",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/463422/backgrounds/6b0615f032788.jpg",
+    "id": "tt36843594",
+    "name": "Dig (2026)",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,9 +180,9 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-    "id": "tt32358390",
-    "name": "The Cycle",
+    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+    "id": "tt36893729",
+    "name": "Ice Cream Man",
     "type": "movie"
   },
   "hulu/animation.jpg": {
@@ -246,15 +246,15 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
+    "id": "tt37433759",
+    "name": "Trinity (2026)",
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
-    "id": "tt0103064",
-    "name": "Terminator 2: Judgment Day",
+    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "id": "tt9603208",
+    "name": "Mission: Impossible - The Final Reckoning",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -294,9 +294,9 @@
     "type": "movie"
   },
   "peacock/crime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75692-2.jpg",
-    "id": "tt0203259",
-    "name": "Law & Order: Special Victims Unit",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/72368/backgrounds/632d5c45d57ce.jpg",
+    "id": "tt0098844",
+    "name": "Law & Order",
     "type": "series"
   },
   "peacock/drama.jpg": {
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-    "id": "tt36893729",
-    "name": "Ice Cream Man",
+    "background": "https://image.tmdb.org/t/p/original/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+    "id": "tt39386269",
+    "name": "Unholy Night",
     "type": "movie"
   }
 }
