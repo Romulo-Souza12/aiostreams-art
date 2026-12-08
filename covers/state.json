@@ -30,7 +30,7 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "background": "https://images.metahub.space/background/medium/tt30472557/img",
     "id": "tt30472557",
     "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
@@ -132,15 +132,15 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
-    "id": "tt39394153",
-    "name": "Firefly Wedding",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/402910/backgrounds/631c553d43765.jpg",
-    "id": "tt14218830",
-    "name": "Abbott Elementary",
+    "background": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
+    "id": "tt43677787",
+    "name": "Family Guy The Peter Clause",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
@@ -150,9 +150,9 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/74897-1.jpg",
-    "id": "tt0437005",
-    "name": "Hell's Kitchen (US)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
+    "id": "tt15791630",
+    "name": "The Kardashians",
     "type": "series"
   },
   "heroes/netflix.jpg": {
@@ -174,15 +174,15 @@
     "type": "series"
   },
   "heroes/prime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
-    "id": "tt7631058",
-    "name": "The Lord of the Rings: The Rings of Power",
+    "background": "https://artworks.thetvdb.com/banners/series/356992/backgrounds/62030538.jpg",
+    "id": "tt5622316",
+    "name": "The Chosen",
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-    "id": "tt36893729",
-    "name": "Ice Cream Man",
+    "background": "https://image.tmdb.org/t/p/original/rxf3zpKOxQTc0xobKewnGpFdNUt.jpg",
+    "id": "tt2229511",
+    "name": "Wer",
     "type": "movie"
   },
   "hulu/animation.jpg": {
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
-    "id": "tt9603208",
-    "name": "Mission: Impossible - The Final Reckoning",
+    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "id": "tt0103064",
+    "name": "Terminator 2: Judgment Day",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -270,9 +270,9 @@
     "type": "movie"
   },
   "paramount/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/446831/backgrounds/67e9845c46113.jpg",
-    "id": "tt31510819",
-    "name": "MobLand",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/452595/backgrounds/687be70e5022b.jpg",
+    "id": "tt33043892",
+    "name": "Dexter: Resurrection",
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
@@ -294,9 +294,9 @@
     "type": "movie"
   },
   "peacock/crime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/72368/backgrounds/632d5c45d57ce.jpg",
-    "id": "tt0098844",
-    "name": "Law & Order",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75692-2.jpg",
+    "id": "tt0203259",
+    "name": "Law & Order: Special Victims Unit",
     "type": "series"
   },
   "peacock/drama.jpg": {
@@ -318,9 +318,9 @@
     "type": "movie"
   },
   "prime/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-    "id": "tt37522541",
-    "name": "Apocalypse Z: New World",
+    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "id": "tt9603208",
+    "name": "Mission: Impossible - The Final Reckoning",
     "type": "movie"
   },
   "prime/comedy.jpg": {
@@ -354,7 +354,7 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
     "id": "tt16995302",
     "name": "The Man with the Bag",
     "type": "movie"
