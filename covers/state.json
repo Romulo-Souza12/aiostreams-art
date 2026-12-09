@@ -30,15 +30,15 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://images.metahub.space/background/medium/tt30472557/img",
+    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
     "id": "tt30472557",
     "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
   },
   "crunchyroll/comedy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/450072/backgrounds/695aa4361590d.jpg",
-    "id": "tt38646611",
-    "name": "Hana-Kimi",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/405920/backgrounds/6181af0258553.jpg",
+    "id": "tt13706018",
+    "name": "SPY x FAMILY",
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -150,21 +150,21 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
-    "id": "tt15791630",
-    "name": "The Kardashians",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9be3e75a62b.jpg",
+    "id": "tt8467296",
+    "name": "Love Island Australia",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
+    "id": "tt37433759",
+    "name": "Trinity (2026)",
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
-    "id": "tt16358384",
-    "name": "Tulsa King",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/463433/backgrounds/6aa96cc698ac1.jpg",
+    "id": "tt36849871",
+    "name": "Marshals",
     "type": "series"
   },
   "heroes/peacock.jpg": {
@@ -234,27 +234,27 @@
     "type": "movie"
   },
   "netflix/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463695/backgrounds/6ad35f3b54859.jpg",
-    "id": "tt8014982",
-    "name": "The Body (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/462458/backgrounds/6b132f7c40188.jpg",
+    "id": "tt36475261",
+    "name": "Pride and Prejudice (2026)",
     "type": "series"
   },
   "netflix/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
+    "background": "https://image.tmdb.org/t/p/original/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
     "id": "tt23289160",
     "name": "Godzilla Minus One",
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
-    "id": "tt37433759",
-    "name": "Trinity (2026)",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
+    "id": "tt0185103",
+    "name": "WWE Raw",
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
-    "id": "tt0103064",
-    "name": "Terminator 2: Judgment Day",
+    "background": "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "id": "tt1745960",
+    "name": "Top Gun: Maverick",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -264,7 +264,7 @@
     "type": "movie"
   },
   "paramount/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
+    "background": "https://image.tmdb.org/t/p/original/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
     "id": "tt0068646",
     "name": "The Godfather",
     "type": "movie"
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-    "id": "tt13609648",
-    "name": "Sense and Sensibility",
+    "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+    "id": "tt37853455",
+    "name": "One Night Only",
     "type": "movie"
   },
   "prime/action.jpg": {
