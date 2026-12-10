@@ -30,7 +30,7 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "background": "https://media.kitsu.app/anime/48323/cover_image/01485b42b8f9b293c0e37d10bb7893e0.jpg",
     "id": "tt30472557",
     "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
@@ -144,33 +144,33 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
+    "id": "tt9170070",
+    "name": "90 Day Fianc\u00e9: The Other Way",
+    "type": "series"
+  },
+  "heroes/hulu.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
+    "id": "tt0056758",
+    "name": "General Hospital",
+    "type": "series"
+  },
+  "heroes/netflix.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/6a87a57615e56.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
+    "type": "series"
+  },
+  "heroes/paramount.jpg": {
     "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
     "id": "tt0121955",
     "name": "South Park",
     "type": "series"
   },
-  "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9be3e75a62b.jpg",
-    "id": "tt8467296",
-    "name": "Love Island Australia",
-    "type": "series"
-  },
-  "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
-    "id": "tt37433759",
-    "name": "Trinity (2026)",
-    "type": "series"
-  },
-  "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463433/backgrounds/6aa96cc698ac1.jpg",
-    "id": "tt36849871",
-    "name": "Marshals",
-    "type": "series"
-  },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463422/backgrounds/6b0615f032788.jpg",
-    "id": "tt36843594",
-    "name": "Dig (2026)",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/270205-3.jpg",
+    "id": "tt2342499",
+    "name": "Below Deck",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,10 +180,10 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/rxf3zpKOxQTc0xobKewnGpFdNUt.jpg",
-    "id": "tt2229511",
-    "name": "Wer",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
+    "id": "tt6289132",
+    "name": "The Boulet Brothers' Dragula",
+    "type": "series"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -192,9 +192,9 @@
     "type": "movie"
   },
   "hulu/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-    "id": "tt0104431",
-    "name": "Home Alone 2: Lost in New York",
+    "background": "https://image.tmdb.org/t/p/original/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+    "id": "tt0457939",
+    "name": "The Holiday",
     "type": "movie"
   },
   "hulu/drama.jpg": {
@@ -210,9 +210,9 @@
     "type": "movie"
   },
   "hulu/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-    "id": "tt21285562",
-    "name": "The Dog Stars",
+    "background": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "id": "tt0104431",
+    "name": "Home Alone 2: Lost in New York",
     "type": "movie"
   },
   "netflix/comedy.jpg": {
@@ -246,15 +246,15 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
-    "id": "tt0185103",
-    "name": "WWE Raw",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/465102/backgrounds/6b01ec2ab128f.jpg",
+    "id": "tt37433759",
+    "name": "Trinity (2026)",
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-    "id": "tt1745960",
-    "name": "Top Gun: Maverick",
+    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "id": "tt9603208",
+    "name": "Mission: Impossible - The Final Reckoning",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -318,9 +318,9 @@
     "type": "movie"
   },
   "prime/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
-    "id": "tt9603208",
-    "name": "Mission: Impossible - The Final Reckoning",
+    "background": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "id": "tt14948432",
+    "name": "Red One",
     "type": "movie"
   },
   "prime/comedy.jpg": {
@@ -354,9 +354,9 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "id": "tt16995302",
-    "name": "The Man with the Bag",
+    "background": "https://image.tmdb.org/t/p/original/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+    "id": "tt32357218",
+    "name": "Shelter",
     "type": "movie"
   },
   "shudder/top-10.jpg": {
