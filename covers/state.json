@@ -30,7 +30,7 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://media.kitsu.app/anime/48323/cover_image/01485b42b8f9b293c0e37d10bb7893e0.jpg",
+    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
     "id": "tt30472557",
     "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
@@ -60,9 +60,9 @@
     "type": "movie"
   },
   "disney/animation.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-    "id": "tt29355505",
-    "name": "Toy Story 5",
+    "background": "https://image.tmdb.org/t/p/original/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+    "id": "tt9362722",
+    "name": "Spider-Man: Across the Spider-Verse",
     "type": "movie"
   },
   "disney/family.jpg": {
@@ -96,9 +96,9 @@
     "type": "movie"
   },
   "hbomax/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-    "id": "tt50389959",
-    "name": "A Story of Derry",
+    "background": "https://image.tmdb.org/t/p/original/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+    "id": "tt32916440",
+    "name": "Marty Supreme",
     "type": "movie"
   },
   "hbomax/horror.jpg": {
@@ -132,21 +132,21 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
+    "id": "tt43691412",
+    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
-    "id": "tt43677787",
-    "name": "Family Guy The Peter Clause",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/399959/backgrounds/60ffe32c785b4.jpg",
+    "id": "tt11691774",
+    "name": "Only Murders in the Building",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
-    "id": "tt9170070",
-    "name": "90 Day Fianc\u00e9: The Other Way",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
+    "id": "tt0121955",
+    "name": "South Park",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -162,28 +162,28 @@
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
-    "id": "tt0121955",
-    "name": "South Park",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/72108-4.jpg",
+    "id": "tt0364845",
+    "name": "NCIS",
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/270205-3.jpg",
-    "id": "tt2342499",
-    "name": "Below Deck",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
+    "id": "tt1191056",
+    "name": "The Real Housewives of New York City",
     "type": "series"
   },
   "heroes/prime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/356992/backgrounds/62030538.jpg",
-    "id": "tt5622316",
-    "name": "The Chosen",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
+    "id": "tt7631058",
+    "name": "The Lord of the Rings: The Rings of Power",
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/rxf3zpKOxQTc0xobKewnGpFdNUt.jpg",
+    "id": "tt2229511",
+    "name": "Wer",
+    "type": "movie"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
-    "id": "tt9603208",
-    "name": "Mission: Impossible - The Final Reckoning",
+    "background": "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "id": "tt1745960",
+    "name": "Top Gun: Maverick",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -318,9 +318,9 @@
     "type": "movie"
   },
   "prime/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-    "id": "tt14948432",
-    "name": "Red One",
+    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
+    "id": "tt9603208",
+    "name": "Mission: Impossible - The Final Reckoning",
     "type": "movie"
   },
   "prime/comedy.jpg": {
