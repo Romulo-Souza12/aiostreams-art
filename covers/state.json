@@ -6,7 +6,7 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "background": "https://image.tmdb.org/t/p/original/tF878APStScPbRUuse1VT3x7FgX.jpg",
     "id": "tt32213169",
     "name": "Way of the Warrior Kid",
     "type": "movie"
@@ -36,9 +36,9 @@
     "type": "movie"
   },
   "crunchyroll/comedy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/405920/backgrounds/6181af0258553.jpg",
-    "id": "tt13706018",
-    "name": "SPY x FAMILY",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/450072/backgrounds/695aa4361590d.jpg",
+    "id": "tt38646611",
+    "name": "Hana-Kimi",
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/432815/backgrounds/6509b0aa5874f.jpg",
+    "id": "tt28313387",
+    "name": "A Returner's Magic Should Be Special",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -120,9 +120,9 @@
     "type": "movie"
   },
   "hbomax/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-    "id": "tt27165187",
-    "name": "The End of Oak Street",
+    "background": "https://image.tmdb.org/t/p/original/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+    "id": "tt32333324",
+    "name": "Batman: Knightfall Part 1: Knightfall",
     "type": "movie"
   },
   "heroes/appletv.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
-    "id": "tt43691412",
-    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -150,9 +150,9 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
-    "id": "tt0056758",
-    "name": "General Hospital",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/463505/backgrounds/6947c937ca0c4.jpg",
+    "id": "tt36885662",
+    "name": "Best Medicine",
     "type": "series"
   },
   "heroes/netflix.jpg": {
@@ -168,9 +168,9 @@
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
-    "id": "tt1191056",
-    "name": "The Real Housewives of New York City",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/372309/backgrounds/66c38af22e4a7.jpg",
+    "id": "tt11363282",
+    "name": "The Real Housewives of Salt Lake City",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -318,9 +318,9 @@
     "type": "movie"
   },
   "prime/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/538U9snNc2fpnOmYXAPUh3zn31H.jpg",
-    "id": "tt9603208",
-    "name": "Mission: Impossible - The Final Reckoning",
+    "background": "https://image.tmdb.org/t/p/original/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+    "id": "tt14948432",
+    "name": "Red One",
     "type": "movie"
   },
   "prime/comedy.jpg": {
