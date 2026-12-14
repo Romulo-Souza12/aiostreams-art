@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -114,27 +114,27 @@
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+    "background": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
     "id": "tt15239678",
     "name": "Dune: Part Two",
     "type": "movie"
   },
   "hbomax/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-    "id": "tt32333324",
-    "name": "Batman: Knightfall Part 1: Knightfall",
+    "background": "https://image.tmdb.org/t/p/original/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+    "id": "tt32588798",
+    "name": "Practical Magic 2",
     "type": "movie"
   },
   "heroes/appletv.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/430654/backgrounds/6b088f1588d98.jpg",
-    "id": "tt26598805",
-    "name": "Nocturne",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/408436/backgrounds/6b0fe5eab3c98.jpg",
+    "id": "tt15203646",
+    "name": "Bad Monkey",
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
+    "id": "tt39394153",
+    "name": "Firefly Wedding",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -150,15 +150,15 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/414093/backgrounds/6515b1ec83c33.jpg",
-    "id": "tt15791630",
-    "name": "The Kardashians",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/74897-1.jpg",
+    "id": "tt0437005",
+    "name": "Hell's Kitchen (US)",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
-    "id": "tt31614143",
-    "name": "The Murder of JonBen\u00e9t Ramsey",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/687aea15c6a81.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -204,7 +204,7 @@
     "type": "movie"
   },
   "hulu/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+    "background": "https://image.tmdb.org/t/p/original/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
     "id": "tt17526714",
     "name": "The Substance",
     "type": "movie"
@@ -246,9 +246,9 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/j1dTMP1Q9Uwb0OJq7WG0lui9IGS.jpg",
-    "id": "tt52899152",
-    "name": "Tyson Fury vs. Anthony Joshua",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
+    "id": "tt31614143",
+    "name": "The Murder of JonBen\u00e9t Ramsey",
     "type": "series"
   },
   "paramount/action.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/dXNzlEIGQ4jDHm9AvHXs546Hi9J.jpg",
-    "id": "tt52316149",
-    "name": "the eternal sunshine diaries: the making of the tour",
+    "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "id": "tt42694116",
+    "name": "the eternal sunshine tour",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -354,9 +354,9 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
-    "id": "tt32357218",
-    "name": "Shelter",
+    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "id": "tt16995302",
+    "name": "The Man with the Bag",
     "type": "movie"
   },
   "shudder/top-10.jpg": {
