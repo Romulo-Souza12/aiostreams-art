@@ -72,9 +72,9 @@
     "type": "movie"
   },
   "disney/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/415151/backgrounds/658495497f018.jpg",
-    "id": "tt12324366",
-    "name": "Percy Jackson and the Olympians",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/399959/backgrounds/60ffe32c785b4.jpg",
+    "id": "tt11691774",
+    "name": "Only Murders in the Building",
     "type": "series"
   },
   "disney/sci-fi.jpg": {
@@ -138,9 +138,9 @@
     "type": "series"
   },
   "heroes/disney.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/402910/backgrounds/631c553d43765.jpg",
-    "id": "tt14218830",
-    "name": "Abbott Elementary",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/415151/backgrounds/658495497f018.jpg",
+    "id": "tt12324366",
+    "name": "Percy Jackson and the Olympians",
     "type": "series"
   },
   "heroes/hbomax.jpg": {
@@ -198,7 +198,7 @@
     "type": "movie"
   },
   "hulu/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+    "background": "https://image.tmdb.org/t/p/original/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
     "id": "tt0482571",
     "name": "The Prestige",
     "type": "movie"
@@ -276,9 +276,9 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
-    "id": "tt2109248",
-    "name": "Transformers: Age of Extinction",
+    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+    "id": "tt1340138",
+    "name": "Terminator Genisys",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
