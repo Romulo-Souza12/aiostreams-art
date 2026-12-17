@@ -144,33 +144,33 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
+    "id": "tt9170070",
+    "name": "90 Day Fianc\u00e9: The Other Way",
+    "type": "series"
+  },
+  "heroes/hulu.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
+    "id": "tt0056758",
+    "name": "General Hospital",
+    "type": "series"
+  },
+  "heroes/netflix.jpg": {
+    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/687aea15c6a81.jpg",
+    "id": "tt31038430",
+    "name": "The Hunting Wives",
+    "type": "series"
+  },
+  "heroes/paramount.jpg": {
     "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
     "id": "tt0121955",
     "name": "South Park",
     "type": "series"
   },
-  "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9be3e75a62b.jpg",
-    "id": "tt8467296",
-    "name": "Love Island Australia",
-    "type": "series"
-  },
-  "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
-    "id": "tt0185103",
-    "name": "WWE Raw",
-    "type": "series"
-  },
-  "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
-    "id": "tt16358384",
-    "name": "Tulsa King",
-    "type": "series"
-  },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/303252-4.jpg",
-    "id": "tt5327970",
-    "name": "The Real Housewives of Potomac",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/270205-3.jpg",
+    "id": "tt2342499",
+    "name": "Below Deck",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,9 +180,9 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/yFzESGHRx67GBRRyVACJ7nz0H2O.jpg",
-    "id": "tt2229511",
-    "name": "Wer",
+    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "id": "tt39386269",
+    "name": "Unholy Night",
     "type": "movie"
   },
   "hulu/animation.jpg": {
@@ -216,7 +216,7 @@
     "type": "movie"
   },
   "netflix/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "background": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
     "id": "tt37593192",
     "name": "Bad Day",
     "type": "movie"
@@ -282,9 +282,9 @@
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
-    "id": "tt34379051",
-    "name": "By Any Means",
+    "background": "https://image.tmdb.org/t/p/original/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
+    "id": "tt50289081",
+    "name": "True to the Game: Quadir's Redemption",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
-    "id": "tt52316149",
-    "name": "the eternal sunshine diaries: the making of the tour",
+    "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+    "id": "tt42694116",
+    "name": "the eternal sunshine tour",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
-    "id": "tt39386269",
-    "name": "Unholy Night",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
+    "id": "tt6289132",
+    "name": "The Boulet Brothers' Dragula",
+    "type": "series"
   }
 }
