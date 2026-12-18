@@ -24,7 +24,7 @@
     "type": "movie"
   },
   "crunchyroll/action.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/424536/backgrounds/64e6cbe29d9c0.jpg",
+    "background": "https://images.metahub.space/background/medium/tt22248376/img",
     "id": "tt22248376",
     "name": "Frieren: Beyond Journey's End",
     "type": "series"
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
+    "id": "tt43691412",
+    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -126,15 +126,15 @@
     "type": "movie"
   },
   "heroes/appletv.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/408436/backgrounds/6b0fe5eab3c98.jpg",
-    "id": "tt15203646",
-    "name": "Bad Monkey",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/455562/backgrounds/6921780c3b5fc.jpg",
+    "id": "tt31710249",
+    "name": "Stick",
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -144,9 +144,9 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
-    "id": "tt9170070",
-    "name": "90 Day Fianc\u00e9: The Other Way",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
+    "id": "tt0121955",
+    "name": "South Park",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -162,21 +162,21 @@
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
-    "id": "tt0121955",
-    "name": "South Park",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
+    "id": "tt16358384",
+    "name": "Tulsa King",
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/270205-3.jpg",
-    "id": "tt2342499",
-    "name": "Below Deck",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
+    "id": "tt1191056",
+    "name": "The Real Housewives of New York City",
     "type": "series"
   },
   "heroes/prime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
-    "id": "tt7631058",
-    "name": "The Lord of the Rings: The Rings of Power",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/443586/backgrounds/66461960568a7.jpg",
+    "id": "tt27792190",
+    "name": "Maxton Hall - The World Between Us",
     "type": "series"
   },
   "heroes/shudder.jpg": {
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-    "id": "tt1745960",
-    "name": "Top Gun: Maverick",
+    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "id": "tt0103064",
+    "name": "Terminator 2: Judgment Day",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -276,15 +276,15 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
-    "id": "tt1340138",
-    "name": "Terminator Genisys",
+    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
+    "id": "tt2109248",
+    "name": "Transformers: Age of Extinction",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
-    "id": "tt50289081",
-    "name": "True to the Game: Quadir's Redemption",
+    "background": "https://image.tmdb.org/t/p/original/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+    "id": "tt34379051",
+    "name": "By Any Means",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-    "id": "tt42694116",
-    "name": "the eternal sunshine tour",
+    "background": "https://image.tmdb.org/t/p/original/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+    "id": "tt52316149",
+    "name": "the eternal sunshine diaries: the making of the tour",
     "type": "movie"
   },
   "prime/action.jpg": {
