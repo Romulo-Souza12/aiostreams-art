@@ -6,7 +6,7 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/hKw8dqVdqNRIuBJUAjUkyaWEnvs.jpg",
+    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
     "id": "tt32213169",
     "name": "Way of the Warrior Kid",
     "type": "movie"
@@ -24,7 +24,7 @@
     "type": "movie"
   },
   "crunchyroll/action.jpg": {
-    "background": "https://images.metahub.space/background/medium/tt22248376/img",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/424536/backgrounds/64e6cbe29d9c0.jpg",
     "id": "tt22248376",
     "name": "Frieren: Beyond Journey's End",
     "type": "series"
@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
-    "id": "tt43691412",
-    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
+    "id": "tt33334216",
+    "name": "The Exiled Heavy Knight Knows How to Game the System",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -168,22 +168,22 @@
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
-    "id": "tt1191056",
-    "name": "The Real Housewives of New York City",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/463501/backgrounds/6b2579a59207f.jpg",
+    "id": "tt36881756",
+    "name": "ted: the animated series",
     "type": "series"
   },
   "heroes/prime.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/443586/backgrounds/66461960568a7.jpg",
-    "id": "tt27792190",
-    "name": "Maxton Hall - The World Between Us",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/447806/backgrounds/6963b1408dfe9.jpg",
+    "id": "tt31812476",
+    "name": "Beast Games",
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
-    "id": "tt39386269",
-    "name": "Unholy Night",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
+    "id": "tt6289132",
+    "name": "The Boulet Brothers' Dragula",
+    "type": "series"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
-    "id": "tt0103064",
-    "name": "Terminator 2: Judgment Day",
+    "background": "https://image.tmdb.org/t/p/original/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+    "id": "tt0172495",
+    "name": "Gladiator",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -276,9 +276,9 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
-    "id": "tt2109248",
-    "name": "Transformers: Age of Extinction",
+    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
+    "id": "tt1340138",
+    "name": "Terminator Genisys",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "id": "tt39386269",
+    "name": "Unholy Night",
+    "type": "movie"
   }
 }
