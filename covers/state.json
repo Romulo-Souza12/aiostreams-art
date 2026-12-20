@@ -48,9 +48,9 @@
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
+    "id": "tt33334216",
+    "name": "The Exiled Heavy Knight Knows How to Game the System",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -126,15 +126,15 @@
     "type": "movie"
   },
   "heroes/appletv.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/455562/backgrounds/6921780c3b5fc.jpg",
-    "id": "tt31710249",
-    "name": "Stick",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/430654/backgrounds/6b088f1588d98.jpg",
+    "id": "tt26598805",
+    "name": "Nocturne",
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
+    "id": "tt43691353",
+    "name": "Overgeared",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -162,9 +162,9 @@
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
-    "id": "tt16358384",
-    "name": "Tulsa King",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/464494/backgrounds/6b1c48806a916.jpg",
+    "id": "tt37196475",
+    "name": "Frisco King",
     "type": "series"
   },
   "heroes/peacock.jpg": {
@@ -180,10 +180,10 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/yFzESGHRx67GBRRyVACJ7nz0H2O.jpg",
+    "id": "tt2229511",
+    "name": "Wer",
+    "type": "movie"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
-    "id": "tt0172495",
-    "name": "Gladiator",
+    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+    "id": "tt0103064",
+    "name": "Terminator 2: Judgment Day",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -276,15 +276,15 @@
     "type": "series"
   },
   "paramount/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/wvlIoof1FnKPLv9jAYanuP31V0C.jpg",
-    "id": "tt1340138",
-    "name": "Terminator Genisys",
+    "background": "https://image.tmdb.org/t/p/original/wxr4Z6E83h14CogsZOzDm1vuDX3.jpg",
+    "id": "tt2109248",
+    "name": "Transformers: Age of Extinction",
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
-    "id": "tt34379051",
-    "name": "By Any Means",
+    "background": "https://image.tmdb.org/t/p/original/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+    "id": "tt1756855",
+    "name": "Coyote vs. Acme",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
-    "id": "tt52316149",
-    "name": "the eternal sunshine diaries: the making of the tour",
+    "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+    "id": "tt37853455",
+    "name": "One Night Only",
     "type": "movie"
   },
   "prime/action.jpg": {
