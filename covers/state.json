@@ -42,15 +42,15 @@
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/402474/backgrounds/64f2849b1d544.jpg",
-    "id": "tt13911284",
-    "name": "Hell's Paradise",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/452426/backgrounds/669d82e988add.jpg",
+    "id": "tt33021990",
+    "name": "Headhunted to Another World: From Salaryman to Big Four!",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/453028/backgrounds/66dabf750e60d.jpg",
-    "id": "tt33334216",
-    "name": "The Exiled Heavy Knight Knows How to Game the System",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -120,9 +120,9 @@
     "type": "movie"
   },
   "hbomax/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
-    "id": "tt32588798",
-    "name": "Practical Magic 2",
+    "background": "https://image.tmdb.org/t/p/original/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+    "id": "tt1160419",
+    "name": "Dune",
     "type": "movie"
   },
   "heroes/appletv.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/478752/backgrounds/6abcd30f6fb5e.jpg",
-    "id": "tt43691353",
-    "name": "Overgeared",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
+    "id": "tt39394153",
+    "name": "Firefly Wedding",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -156,15 +156,15 @@
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/687aea15c6a81.jpg",
-    "id": "tt31038430",
-    "name": "The Hunting Wives",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
+    "id": "tt31614143",
+    "name": "The Murder of JonBen\u00e9t Ramsey",
     "type": "series"
   },
   "heroes/paramount.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/464494/backgrounds/6b1c48806a916.jpg",
-    "id": "tt37196475",
-    "name": "Frisco King",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/413215/backgrounds/626c447fe882e.jpg",
+    "id": "tt16358384",
+    "name": "Tulsa King",
     "type": "series"
   },
   "heroes/peacock.jpg": {
@@ -246,9 +246,9 @@
     "type": "movie"
   },
   "netflix/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
-    "id": "tt31614143",
-    "name": "The Murder of JonBen\u00e9t Ramsey",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/485403/backgrounds/6b26e58ff05ea.jpg",
+    "id": "tt43098190",
+    "name": "Raising the Cannons",
     "type": "series"
   },
   "paramount/action.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
-    "id": "tt37853455",
-    "name": "One Night Only",
+    "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+    "id": "tt13609648",
+    "name": "Sense and Sensibility",
     "type": "movie"
   },
   "prime/action.jpg": {
