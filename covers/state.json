@@ -42,9 +42,9 @@
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/452426/backgrounds/669d82e988add.jpg",
-    "id": "tt33021990",
-    "name": "Headhunted to Another World: From Salaryman to Big Four!",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/402474/backgrounds/64f2849b1d544.jpg",
+    "id": "tt13911284",
+    "name": "Hell's Paradise",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/472641/backgrounds/6aa7d2918ec45.jpg",
-    "id": "tt39394153",
-    "name": "Firefly Wedding",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/470347/backgrounds/6ac2211313696.jpg",
+    "id": "tt43650419",
+    "name": "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -150,15 +150,15 @@
     "type": "series"
   },
   "heroes/hulu.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/75332-1.jpg",
-    "id": "tt0056758",
-    "name": "General Hospital",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9be3e75a62b.jpg",
+    "id": "tt8467296",
+    "name": "Love Island Australia",
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
-    "id": "tt31614143",
-    "name": "The Murder of JonBen\u00e9t Ramsey",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9367460154d.jpg",
+    "id": "tt8000638",
+    "name": "Sorry For Your Loss",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -234,9 +234,9 @@
     "type": "movie"
   },
   "netflix/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/462458/backgrounds/6b132f7c40188.jpg",
-    "id": "tt36475261",
-    "name": "Pride and Prejudice (2026)",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/454159/backgrounds/6b0dd8f8eaced.jpg",
+    "id": "tt31614143",
+    "name": "The Murder of JonBen\u00e9t Ramsey",
     "type": "series"
   },
   "netflix/sci-fi.jpg": {
@@ -252,9 +252,9 @@
     "type": "series"
   },
   "paramount/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
-    "id": "tt0103064",
-    "name": "Terminator 2: Judgment Day",
+    "background": "https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "id": "tt1745960",
+    "name": "Top Gun: Maverick",
     "type": "movie"
   },
   "paramount/comedy.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-    "id": "tt13609648",
-    "name": "Sense and Sensibility",
+    "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+    "id": "tt37853455",
+    "name": "One Night Only",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -324,9 +324,9 @@
     "type": "movie"
   },
   "prime/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
-    "id": "tt32565993",
-    "name": "The Sheep Detectives",
+    "background": "https://image.tmdb.org/t/p/original/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+    "id": "tt6166392",
+    "name": "Wonka",
     "type": "movie"
   },
   "prime/drama.jpg": {
@@ -336,15 +336,15 @@
     "type": "movie"
   },
   "prime/horror.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
-    "id": "tt40855841",
-    "name": "Nayyi Navelli",
+    "background": "https://image.tmdb.org/t/p/original/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+    "id": "tt27047903",
+    "name": "Scream 7",
     "type": "movie"
   },
   "prime/originals.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/424855/backgrounds/6b07816cd33a1.jpg",
-    "id": "tt18224594",
-    "name": "Blade Runner 2099",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/367506/backgrounds/62e95380cdec6.jpg",
+    "id": "tt7631058",
+    "name": "The Lord of the Rings: The Rings of Power",
     "type": "series"
   },
   "prime/sci-fi.jpg": {
