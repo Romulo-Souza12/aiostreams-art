@@ -30,7 +30,7 @@
     "type": "series"
   },
   "crunchyroll/anime-movies.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+    "background": "https://image.tmdb.org/t/p/original/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
     "id": "tt30472557",
     "name": "Chainsaw Man - The Movie: Reze Arc",
     "type": "movie"
@@ -66,9 +66,9 @@
     "type": "movie"
   },
   "disney/family.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/tyfO9jHgkhypUFizRVYD0bytPjP.jpg",
-    "id": "tt6208148",
-    "name": "Snow White",
+    "background": "https://image.tmdb.org/t/p/original/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+    "id": "tt27419466",
+    "name": "Moana",
     "type": "movie"
   },
   "disney/originals.jpg": {
@@ -156,9 +156,9 @@
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/5d9367460154d.jpg",
-    "id": "tt8000638",
-    "name": "Sorry For Your Loss",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
+    "id": "tt0185103",
+    "name": "WWE Raw",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
-    "id": "tt37853455",
-    "name": "One Night Only",
+    "background": "https://image.tmdb.org/t/p/original/b33E34IywGC4NWYY3G1ck7uehNF.jpg",
+    "id": "tt0298148",
+    "name": "Shrek 2",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -324,9 +324,9 @@
     "type": "movie"
   },
   "prime/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-    "id": "tt6166392",
-    "name": "Wonka",
+    "background": "https://image.tmdb.org/t/p/original/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+    "id": "tt32565993",
+    "name": "The Sheep Detectives",
     "type": "movie"
   },
   "prime/drama.jpg": {
