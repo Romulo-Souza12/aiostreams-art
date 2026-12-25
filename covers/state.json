@@ -42,15 +42,15 @@
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/402474/backgrounds/64f2849b1d544.jpg",
-    "id": "tt13911284",
-    "name": "Hell's Paradise",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/389597/backgrounds/6599d5d05abaa.jpg",
+    "id": "tt21209876",
+    "name": "Solo Leveling",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
-    "id": "tt7441658",
-    "name": "Black Clover",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
+    "id": "tt43691412",
+    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
     "type": "series"
   },
   "disney/action.jpg": {
@@ -60,9 +60,9 @@
     "type": "movie"
   },
   "disney/animation.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-    "id": "tt9362722",
-    "name": "Spider-Man: Across the Spider-Verse",
+    "background": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "id": "tt29355505",
+    "name": "Toy Story 5",
     "type": "movie"
   },
   "disney/family.jpg": {
@@ -132,9 +132,9 @@
     "type": "series"
   },
   "heroes/crunchyroll.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
-    "id": "tt43691412",
-    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "background": "https://artworks.thetvdb.com/banners/series/331753/backgrounds/5f28da5d508c9.jpg",
+    "id": "tt7441658",
+    "name": "Black Clover",
     "type": "series"
   },
   "heroes/disney.jpg": {
@@ -144,9 +144,9 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/363769/backgrounds/63e4e5907e77e.jpg",
-    "id": "tt9170070",
-    "name": "90 Day Fianc\u00e9: The Other Way",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/462960/backgrounds/6901333af2e46.jpg",
+    "id": "tt36694933",
+    "name": "90 Day: Hunt for Love",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -156,9 +156,9 @@
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/76779-1.jpg",
-    "id": "tt0185103",
-    "name": "WWE Raw",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/315321/backgrounds/66cecff29733d.jpg",
+    "id": "tt4687880",
+    "name": "Goliath",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -168,9 +168,9 @@
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/463501/backgrounds/6b2579a59207f.jpg",
-    "id": "tt36881756",
-    "name": "ted: the animated series",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
+    "id": "tt1191056",
+    "name": "The Real Housewives of New York City",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,10 +180,10 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "id": "tt39386269",
+    "name": "Unholy Night",
+    "type": "movie"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -360,9 +360,9 @@
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
-    "id": "tt39386269",
-    "name": "Unholy Night",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
+    "id": "tt6289132",
+    "name": "The Boulet Brothers' Dragula",
+    "type": "series"
   }
 }
