@@ -6,9 +6,9 @@
     "type": "movie"
   },
   "appletv/drama.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-    "id": "tt32213169",
-    "name": "Way of the Warrior Kid",
+    "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+    "id": "tt6262770",
+    "name": "Tenzing",
     "type": "movie"
   },
   "appletv/sci-fi.jpg": {
@@ -42,21 +42,21 @@
     "type": "series"
   },
   "crunchyroll/fantasy.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/389597/backgrounds/6599d5d05abaa.jpg",
-    "id": "tt21209876",
-    "name": "Solo Leveling",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/429310/backgrounds/65a2223570de7.jpg",
+    "id": "tt25811262",
+    "name": "Zom 100: Bucket List of the Dead",
     "type": "series"
   },
   "crunchyroll/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/473642/backgrounds/6a2d7204ebd93.jpg",
-    "id": "tt43691412",
-    "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/432815/backgrounds/6509b0aa5874f.jpg",
+    "id": "tt28313387",
+    "name": "A Returner's Magic Should Be Special",
     "type": "series"
   },
   "disney/action.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-    "id": "tt20969586",
-    "name": "Thunderbolts*",
+    "background": "https://image.tmdb.org/t/p/original/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+    "id": "tt6263850",
+    "name": "Deadpool & Wolverine",
     "type": "movie"
   },
   "disney/animation.jpg": {
@@ -114,15 +114,15 @@
     "type": "series"
   },
   "hbomax/sci-fi.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-    "id": "tt27165187",
-    "name": "The End of Oak Street",
-    "type": "movie"
-  },
-  "hbomax/top-10.jpg": {
     "background": "https://image.tmdb.org/t/p/original/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
     "id": "tt15239678",
     "name": "Dune: Part Two",
+    "type": "movie"
+  },
+  "hbomax/top-10.jpg": {
+    "background": "https://image.tmdb.org/t/p/original/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
+    "id": "tt32588798",
+    "name": "Practical Magic 2",
     "type": "movie"
   },
   "heroes/appletv.jpg": {
@@ -144,9 +144,9 @@
     "type": "series"
   },
   "heroes/hbomax.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/462960/backgrounds/6901333af2e46.jpg",
-    "id": "tt36694933",
-    "name": "90 Day: Hunt for Love",
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/75897-11.jpg",
+    "id": "tt0121955",
+    "name": "South Park",
     "type": "series"
   },
   "heroes/hulu.jpg": {
@@ -156,9 +156,9 @@
     "type": "series"
   },
   "heroes/netflix.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/315321/backgrounds/66cecff29733d.jpg",
-    "id": "tt4687880",
-    "name": "Goliath",
+    "background": "https://artworks.thetvdb.com/banners/series/364439/backgrounds/5f79a9e5ec55a.jpg",
+    "id": "tt8962124",
+    "name": "Emily in Paris",
     "type": "series"
   },
   "heroes/paramount.jpg": {
@@ -168,9 +168,9 @@
     "type": "series"
   },
   "heroes/peacock.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/fanart/original/84669-4.jpg",
-    "id": "tt1191056",
-    "name": "The Real Housewives of New York City",
+    "background": "https://artworks.thetvdb.com/banners/v4/series/372309/backgrounds/66c38af22e4a7.jpg",
+    "id": "tt11363282",
+    "name": "The Real Housewives of Salt Lake City",
     "type": "series"
   },
   "heroes/prime.jpg": {
@@ -180,10 +180,10 @@
     "type": "series"
   },
   "heroes/shudder.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
-    "id": "tt39386269",
-    "name": "Unholy Night",
-    "type": "movie"
+    "background": "https://artworks.thetvdb.com/banners/fanart/original/251889-7.jpg",
+    "id": "tt2058303",
+    "name": "Fresh Meat",
+    "type": "series"
   },
   "hulu/animation.jpg": {
     "background": "https://image.tmdb.org/t/p/original/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -216,9 +216,9 @@
     "type": "movie"
   },
   "netflix/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-    "id": "tt37593192",
-    "name": "Bad Day",
+    "background": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "id": "tt36408401",
+    "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "type": "movie"
   },
   "netflix/drama.jpg": {
@@ -258,9 +258,9 @@
     "type": "movie"
   },
   "paramount/comedy.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
-    "id": "tt0109830",
-    "name": "Forrest Gump",
+    "background": "https://image.tmdb.org/t/p/original/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+    "id": "tt1756855",
+    "name": "Coyote vs. Acme",
     "type": "movie"
   },
   "paramount/drama.jpg": {
@@ -282,9 +282,9 @@
     "type": "movie"
   },
   "paramount/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-    "id": "tt1756855",
-    "name": "Coyote vs. Acme",
+    "background": "https://image.tmdb.org/t/p/original/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+    "id": "tt7526136",
+    "name": "Heart of the Beast",
     "type": "movie"
   },
   "peacock/comedy.jpg": {
@@ -312,9 +312,9 @@
     "type": "movie"
   },
   "peacock/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
-    "id": "tt6467266",
-    "name": "Sing 2",
+    "background": "https://image.tmdb.org/t/p/original/bfnQPbcmPAXO2QmDONalx4vNWPB.jpg",
+    "id": "tt0293815",
+    "name": "Friday After Next",
     "type": "movie"
   },
   "prime/action.jpg": {
@@ -354,15 +354,15 @@
     "type": "movie"
   },
   "prime/top-10.jpg": {
-    "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "id": "tt16995302",
-    "name": "The Man with the Bag",
+    "background": "https://image.tmdb.org/t/p/original/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+    "id": "tt0319343",
+    "name": "Elf",
     "type": "movie"
   },
   "shudder/top-10.jpg": {
-    "background": "https://artworks.thetvdb.com/banners/v4/series/323152/backgrounds/6139215c2cd4d.jpg",
-    "id": "tt6289132",
-    "name": "The Boulet Brothers' Dragula",
-    "type": "series"
+    "background": "https://image.tmdb.org/t/p/original/qkgrtXdYIdntZmrhz3JolhahXKF.jpg",
+    "id": "tt39386269",
+    "name": "Unholy Night",
+    "type": "movie"
   }
 }
